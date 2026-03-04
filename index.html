@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="author" content="NUGMC 67 bass U.Seita" />
+
+    <!--ファビコンのファイル形式を.gzipにしてサイズを小さくしたほうがいいらしい-->
+    <link rel="shortcut icon" href="favicon.ico" />
+
+    <!--検索エンジンの結果とかに表示されるホームページの説明-->
+    <meta
+      name="description"
+      content="名古屋大学ギターマンドリンクラブホームページ"
+    />
+
+    <!--どんな言葉で検索されたときに出すか書く。今はほとんど意味ないらしい-->
+    <meta
+      name="keywords"
+      content="名古屋大学ギターマンドリンクラブ, 名大ギタマン, ギターマンドリン, ギタマン"
+    />
+
+    <!-- 外部のフォントを読み込むためのやつ -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+
+    <!-- 外部のKoHoというフォントを読み込んでる。最後のrelはこのリンクがスタイルシート（CSS）であることを指定している -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- アイコンフォントをcssファイルから読み込んでる -->
+    <link rel="stylesheet" href="fonts/icomoon/style.css" />
+    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
+
+    <!-- なんかいろんなcssファイルを読んでる -->
+    <link rel="stylesheet" href="css/tiny-slider.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/flatpickr.min.css" />
+    <link rel="stylesheet" href="css/glightbox.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      .no-link-color {
+        color: #000; /* 例: 黒色 */
+        text-decoration: none;
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+ <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-DLJZBERTF1"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-DLJZBERTF1");
+    </script>
+
+    <title>名古屋大学ギターマンドリンクラブ</title>
+  </head>
+
+  <body>
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icofont-close js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <nav class="site-nav mt-3 clearfix">
+      <div class="container">
+        <div class="site-navigation d-flex align-items-center">
+          <div class="d-flex align-items-center">
+            <img
+              src="images/logo.png"
+              alt="Logo Image"
+              class="rounded-circle me-2"
+              style="width: 40px; height: 40px"
+            />
+            <a href="#home" class="logo m-0 float-start">NUGMC</a>
+          </div>
+
+          <!-- ナビゲーションメニュー -->
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-start site-menu ms-3"
+          >
+            <li class="active"><a href="#home">ホーム</a></li>
+            <li><a href="invitation.html">新入生の方へ</a></li>
+            <!-- <li><a href="#about">About us</a></li> -->
+            <li><a href="#concert">演奏会情報</a></li>
+            <!-- <li><a href="#introductions">パート紹介</a></li> -->
+            <li class="has-children">
+              <a href="#introductions">パート紹介</a>
+              <ul class="dropdown">
+                <li><a href="introductions/Mandolin.html">マンドリン</a></li>
+                <li><a href="introductions/Mandola.html">マンドラ</a></li>
+                <li><a href="introductions/Guitar.html">ギター</a></li>
+                <li><a href="introductions/Mandoloncello.html">チェロ</a></li>
+                <li>
+                  <a href="introductions/Contrabass.html">コントラバス</a>
+                </li>
+                <li><a href="introductions/Mandolone.html">ローネ</a></li>
+              </ul>
+            </li>
+            <li><a href="PreviousConcerts.html">過去の演奏会</a></li>
+            <!-- <li><a href="#members">Member introductions</a></li> -->
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-end site-menu ms-auto"
+          >
+            <li class="cta-button">
+              <a href="mailto:gitamania.nu@gmail.com">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- スマホで見た時に表示されるメニュー -->
+          <a
+            href="#"
+            class="burger ms-auto float-end site-menu-toggle js-menu-toggle d-inline-block d-lg-none"
+            data-toggle="collapse"
+            data-target="#main-navbar"
+          >
+            <span></span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ヒーローセクション、トップに配置され目立つところ -->
+    <section id="home">
+      <div class="hero">
+        <div class="container">
+          <div class="row align-items-center">
+            <!-- 左側 -->
+            <div class="col-lg-5 h-100">
+              <div class="masthead" data-aos="fade-up" data-aos-delay="">
+                <h1>Nagoya Univ. Guitar-Mandolin Club</h1>
+                <p class="mb-5">
+                  名古屋大学ギターマンドリンクラブは国立大学法人名古屋大学文化サークル連盟所属の公認音楽系サークルです。
+                  私たちのサークルではギター、マンドリン、コントラバスなどの楽器を使って合奏をしています。
+                  年に2回行われる演奏会にむけて、春・夏・秋の合宿、普段の練習などみんな笑顔で楽しく活動しています。
+                </p>
+
+                <!-- （より詳しい説明）のボタン -->
+                <!-- <p>
+								<a href="#" class="btn btn-primary me-4">Get in touch</a>
+								<a href="#">Learn more</a>
+							</p> -->
+              </div>
+            </div>
+            <!-- 右側　画像をはる -->
+            <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+              <div class="image-wrap">
+                <img
+                  src="images/hero-img-min.jpg"
+                  alt="Image"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+            <!-- 以下動画のやつ -->
+            <!-- <div class="col-lg-7"  data-aos="fade-up" data-aos-delay="100">
+						<div class="video-img-wrap">
+							<a href="https://www.youtube.com/watch?v=mwtbEGNABWU" class="video-play-btn glightbox3">
+								<span class="icon-play"></span>
+							</a>
+							<img src="images/hero-img-min.png" alt="Image" class="img-fluid">
+						</div>
+					</div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SNSへのリンクとか -->
+    <div class="container mb-5" data-aos="fade-up" data-aos-delay="200">
+      <div class="social-inline">
+        <ul class="list-unstyled d-inline-flex">
+          <!-- <li class="me-4"><a href="#" class="d-flex align-items-center"><span class="icon-facebook me-3"></span><span>Facebook</span></a></li> -->
+          <li class="me-4">
+            <a
+              href="https://x.com/meidaimandlin?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+              class="d-flex align-items-center text-decoration-none"
+              ><span class="icon-twitter me-3"></span><span>Twitter</span></a
+            >
+          </li>
+          <li class="me-4">
+            <a
+              href="https://www.instagram.com/meidai_gmc/"
+              class="d-flex align-items-center text-decoration-none"
+              ><span class="icon-instagram me-3"></span
+              ><span>Instagram</span></a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 新入生向けページへのリンク -->
+    <section id="invitation" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h2 class="display-7 fw-bold" style="color: #333">新入生の方へ</h2>
+            <p>
+              こんにちは！名古屋大学ギターマンドリンクラブ（通称：ギタマン）です。
+              ギター、マンドリン、コントラバスなどの楽器を使って合奏をしています。
+              年に2回行われる演奏会にむけて、春・夏・秋の合宿、普段の練習などみんな笑顔で楽しく活動しています。
+              以下のページでは、ギタマンの活動内容や合宿、演奏会について紹介しています。
+              <strong
+                >またSNSなどでも情報を発信しているので、ぜひチェックしてみてください！</strong
+              >
+            </p>
+            <a href="invitation.html" class="btn btn-info mt-4">詳しく見る</a>
+          </div>
+          <div class="col-lg-4 mt-3">
+            <img
+              src="images/invitation/top.jpg"
+              alt="新入生向けページ"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 演奏会情報 -->
+    <section id="concert" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-7 fw-bold" style="color: #333">
+            次回演奏会について
+          </h2>
+          <hr
+            class="my-4 mx-auto"
+            style="width: 100px; border: 2px solid #555"
+          />
+        </div>
+
+        <div class="row">
+          <!--
+          <div class="col-lg-8"> -->
+            <div class="text-center mb-4">
+              <h5 class="fw-bold" style="font-size: 1.3rem; color: #333">
+                東北大学・名古屋大学　春の合同演奏会 2026
+              </h5>
+              <p style="font-size: 1.1rem">
+                <strong>場所:</strong> 刈谷市総合文化センター
+                アイリス（大ホール）<br />
+                <strong>日時:</strong> 2026年5月5日(火)<br />
+                <!--
+                <strong>曲目:</strong><br />
+                <p style="font-size: 18px">
+                  1st stage 
+                </p>
+                <li>ディズニーメドレー (名古屋大学ギターマンドリンクラブ2025ver.) /遠藤秀安編</li>
+                <li>幻想曲第１番イ短調 作品２２ /久保田孝</li>
+                <li>杜の鼓動Ⅴ ある雪の日の記憶 /丸本大悟</li>
+                <p style="font-size: 18px; margin-top: 15px">
+                  2nd stage 
+                </p>
+                <li>マンドリンオーケストラの為の２つの情景「高丘親王航海記」 /坂野嘉彦</li>
+                <li>序曲 /帰山栄治</li>
+                -->
+                
+              </p>
+            </div>
+           <!-- 
+          </div>  -->
+
+          <!--
+          <div class="col-lg-4 text-center">
+            <img
+              src="images/poster/teien68.png"
+              alt="パンフレット"
+              class="img-fluid rounded shadow-sm"
+            />
+          </div>
+        -->
+        </div>
+
+        <div class="mt-5">
+          <div class="text-center mb-4">
+            <h2 class="display-7 fw-bold" style="color: #333">アクセス</h2>
+            <hr
+              class="my-4 mx-auto"
+              style="width: 100px; border: 2px solid #555"
+            />
+          </div>
+          <div class="ratio ratio-16x9">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1780.123695446298!2d137.00707115359745!3d34.98945456552099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60049cee8ec8d24d%3A0xd0c627fa41d52077!2z5YiI6LC35biC57eP5ZCI5paH5YyW44K744Oz44K_44O8IOOCouOCpOODquOCuQ!5e0!3m2!1sja!2sjp!4v1767175219586!5m2!1sja!2sjp"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 楽器紹介 -->
+    <section id="introductions">
+      <div class="section introduction of instruments">
+        <div class="container">
+          <div class="row mb-8">
+            <div class="col-lg-8" data-aos="fade-up" data-aos-delay="">
+              <h3 class="subheading"></h3>
+              <hr />
+              <h2 class="heading">パート紹介</h2>
+              <h5>
+                それぞれのパートをクリックするとパートごとのメンバー紹介をご覧になれます。
+              </h5>
+              <hr />
+            </div>
+          </div>
+
+          <div class="row g-5 d-flex align-items-stretch">
+            <!-- ドリン -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Mandolin.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/dolin.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">マンドリンパート</h3>
+                    <p>
+                      マンドリンはイタリアで生まれた撥弦楽器です。
+                      マンドリン属の楽器の中で一番小さいボディをもち、ヴァイオリンと同じ音域の楽器です。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- ドラ -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Mandola.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/dola.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">マンドラパート</h3>
+                    <p>
+                      マンドラはマンドリンより一回り大きな楽器です。
+                      弦楽器のビオラより1オクターブ低く、人の声域に近い音域をもつマンドラ・テノールを弾いています。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- ギター -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Guitar.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/guitar.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">ギターパート</h3>
+                    <p>
+                      様々な種類のあるギターのうち、マンドリンオーケストラで使用するのはクラシックギターです。
+                      高音弦にナイロンの弦を使用し、それを爪を使って弾くため柔らかい音が出ます。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- チェロ -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Mandoloncello.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/cello.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">マンドロンチェロパート</h3>
+                    <p>
+                      マンドロンチェロはマンドラよりさらに大きいマンドリン属の楽器です。
+                      弦楽器のチェロと同じ音域を持ちます。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- コントラバス -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Contrabass.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/bass.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">コントラバスパート</h3>
+                    <p>
+                      コントラバスは擦弦楽器に分類される楽器です。
+                      オーケストラではマンドリン属の苦手な伸びる音で合奏をしたから支えます。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <!-- ローネ -->
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="">
+              <a href="introductions/Mandolone.html" class="">
+                <div class="feature-1 position-relative d-block h-100">
+                  <!-- 画像を左上に固定 -->
+                  <div
+                    class="image-container"
+                    style="position: absolute; top: 3; left: 3"
+                  >
+                    <img
+                      class="rounded-circle img-fluid"
+                      src="images/lone.jpg"
+                      alt=""
+                      style="width: 150px; height: 150px; object-fit: cover"
+                    />
+                  </div>
+
+                  <!-- テキストブロック -->
+                  <div class="text-container" style="padding-top: 170px">
+                    <h3 class="no-link-color">ローネパート</h3>
+                    <p>
+                      マンドローネはマンドリン属の楽器の中で最大の楽器です。
+                      所有するマンドリンオーケストラの少ない、希少価値の高い楽器でもあります。
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター、一番下に出るやつ -->
+    <section id="contact">
+      <div class="site-footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-5 mx-auto">
+              <div class="widget">
+                <h3>お問い合わせ</h3>
+                <p>
+                  お問い合わせは下記メールリンクよりメールソフトウェアを起動してお送りください。
+                  お気軽な質問等に関してはXもしくはインスタグラムのダイレクトメールでもお答えします。
+                </p>
+              </div>
+              <!-- /.widget -->
+              <div class="widget">
+                <h3>Connect</h3>
+                <ul class="list-unstyled social">
+                  <li>
+                    <a href="mailto:gitamania.nu@gmail.com"
+                      ><span class="icon-envelope"></span
+                    ></a>
+                  </li>
+                  <!-- メールリンクの追加 -->
+                  <li>
+                    <a href="https://www.instagram.com/meidai_gmc/"
+                      ><span class="icon-instagram"></span
+                    ></a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://x.com/meidaimandlin?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                      ><span class="icon-twitter"></span
+                    ></a>
+                  </li>
+                  <!-- <li><a href="#"><span class="icon-facebook"></span></a></li>
+								<li><a href="#"><span class="icon-linkedin"></span></a></li>
+								<li><a href="#"><span class="icon-pinterest"></span></a></li>
+								<li><a href="#"><span class="icon-dribbble"></span></a></li> -->
+                </ul>
+              </div>
+              <!-- /.widget -->
+            </div>
+            <!-- /.col-lg-3 -->
+          </div>
+          <!-- /.row -->
+        </div>
+        <!-- /.container -->
+      </div>
+      <!-- /.site-footer -->
+    </section>
+
+    <!-- Preloader -->
+    <!-- ページの読み込み状態の表示 -->
+    <div id="overlayer"></div>
+    <div class="loader">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/flatpickr.js"></script>
+    <script src="js/glightbox.min.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>

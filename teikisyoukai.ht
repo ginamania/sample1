@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="author" content="NUGMC 67 bass U.Seita" />
+    <link rel="shortcut icon" href="favicon.ico" />
+
+    <meta
+      name="description"
+      content="名古屋大学ギターマンドリンクラブの過去の演奏会"
+    />
+    <meta
+      name="keywords"
+      content="名古屋大学ギターマンドリンクラブ, 名大ギタマン, ギターマンドリン, ギタマン"
+    />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="fonts/icomoon/style.css" />
+    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
+
+    <link rel="stylesheet" href="css/tiny-slider.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/flatpickr.min.css" />
+    <link rel="stylesheet" href="css/glightbox.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/timeline.css" />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-DLJZBERTF1"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-DLJZBERTF1");
+    </script>
+
+    <title>名古屋大学ギターマンドリンクラブ &mdash; 定期演奏会ページ</title>
+  </head>
+
+  <body>
+    <!-- モバイル用のナビゲーションメニューを作成するための構造を定義している -->
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icofont-close js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <!-- ナビゲーションメニュー -->
+    <nav class="site-nav mt-3 clearfix">
+      <div class="container">
+        <div class="site-navigation d-flex align-items-center">
+          <div class="d-flex align-items-center">
+            <img
+              src="images/logo.png"
+              alt="Logo Image"
+              class="rounded-circle me-2"
+              style="width: 40px; height: 40px"
+            />
+            <a href="index.html" class="logo m-0 float-start">NUGMC</a>
+          </div>
+
+          <!-- ナビゲーションメニュー -->
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-start site-menu ms-3"
+          >
+            <li><a href="index.html">ホーム</a></li>
+            <!-- <li><a href="#about">About us</a></li> -->
+            <li><a href="index.html#concert">演奏会情報</a></li>
+            <li><a href="index.html#introductions">パート紹介</a></li>
+            <li>
+              <a href="PreviousConcerts.html">過去の演奏会</a>
+            </li>
+            <!-- <li><a href="#members">Member introductions</a></li> -->
+            <li><a href="index.html#contact">お問い合わせ</a></li>
+          </ul>
+
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-end site-menu ms-auto"
+          >
+            <li class="cta-button">
+              <a href="mailto:gitamania.nu@gmail.com">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- スマホで見た時に表示されるメニュー -->
+          <a
+            href="#"
+            class="burger ms-auto float-end site-menu-toggle js-menu-toggle d-inline-block d-lg-none"
+            data-toggle="collapse"
+            data-target="#main-navbar"
+          >
+            <span></span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-light py-4">
+      <div class="container text-center">
+        <h1 class="mb-3">名古屋大学ギターマンドリンクラブ</h1>
+        <h2 style="color: #0508af">第67回定期演奏会特設ページ</h2>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <!-- パンフレット画像 -->
+      <section class="text-center mb-5">
+        <img
+          src="images/poster/teien67.jpg"
+          class="img-fluid w-50"
+          alt="定期演奏会パンフレット"
+        />
+      </section>
+
+      <!-- カウントダウン写真 -->
+      <section class="text-center mb-5">
+        <div class="container">
+          <div class="row">
+            <!-- 1つ目の画像 -->
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/10.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真1"
+              />
+            </div>
+            <!-- 2つ目の画像 -->
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/9.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真2"
+              />
+            </div>
+            <!-- 3つ目の画像 -->
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/8.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真3"
+              />
+            </div>
+
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/7.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真1"
+              />
+            </div>
+            <!-- 2つ目の画像 -->
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/6.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真2"
+              />
+            </div>
+            <!-- 3つ目の画像 -->
+            <div class="col-12 col-md-4 mb-3">
+              <img
+                src="images/countdown/5.jpg"
+                class="img-fluid"
+                alt="カウントダウン写真3"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 曲目紹介 -->
+      <section class="text-center">
+        <div class="container">
+          <h3 class="mb-4">曲目紹介</h3>
+
+          <div class="text-start mx-auto" style="max-width: 600px">
+            <!-- 1st Stage -->
+            <h6 class="fw-bold" style="color: #5c5c5caf">1st Stage</h6>
+            <ul class="list-unstyled mb-4">
+              <li class="mb-4">
+                <strong>キャッツメドレー</strong><br />
+                &emsp;Andrew Lloyd Webber / 遠藤秀安 編<br />
+                <p class="text-muted mt-2">
+                  &emsp;この曲は、劇団四季を愛するドラパートのリーダーの強い希望により、この演奏会のオープニングを飾る一曲として選ばれました。
+                  遠藤秀安さんによる編曲で、劇団四季のミュージカル「キャッツ」の中から特に印象的な楽曲を選び、華やかなメドレーに仕上げています。<br />
+
+                  &emsp;キャッツの音楽にはドラムとフルートが欠かせないという想いから、両パートが加わっています。ドラムはドラパートの2年生が担当し、
+                  吹奏楽で培った経験を活かしたかっこいい演奏を披露してくれます。その力強くかっこいいリズムにぜひご注目ください。
+                  また、フルートも吹奏楽で経験のある1年生が担当しており、
+                  若さあふれる堂々とした演奏で魅力を加えています。<br />
+                  &emsp;このメドレーの編曲には、劇団四季のキャッツを5回も観劇するほどの熱意を持つドラパートリーダーのこだわりが詰め込まれています。
+                  どのメロディーをどのパートが演奏するかまで丁寧に考え抜かれた楽曲構成が魅力です。
+                  特に中間部で演奏される「Memory」のソロは、このドラパートリーダーとコンマスが担当しています。
+                  キャッツへの深い愛情が詰まったソロをぜひお楽しみください。<br />
+                  &emsp;キャッツの世界観を存分に味わえる、この特別なメドレーにご期待ください！
+                </p>
+              </li>
+              <li class="mb-4">
+                <strong>My Heart Will Go On</strong><br />
+                &emsp;James Horner / 久保田孝 編<br />
+                <p class="text-muted mt-2">
+                  &emsp;1997年公開の映画「タイタニック」の主題歌として有名なこの曲は、
+                  ジャックとローズが出会うシーンなど、映画の中でも特に印象的な場面で使用されています。
+                  その感動的で雄大なメロディーは、聴く人の心に深く響く名曲です。<br />
+                  &emsp;今回の演奏では、この名曲をマンドリンで表現するために、指揮者を中心に細部までこだわり抜いて仕上げてきました。
+                  曲の冒頭と後半には、コンマスによるソロがあります。
+                  サブコンがどのようにこの楽曲を作り上げてきたのか、その熱意と工夫を感じながら、
+                  またコンマスによる繊細で情感あふれるソロにもご注目ください。<br />
+                  &emsp;
+                  この「タイタニック」の名曲が、マンドリンの音色でどのように表現されるのか、ぜひお楽しみください！
+                </p>
+              </li>
+              <li class="mb-4">
+                <strong>星の航路 -Phantasmal Overture vol.5-</strong><br />
+                &emsp;柴崎利文<br />
+                <p class="text-muted mt-2">
+                  &emsp;1st
+                  stage最後となるこの曲は柴崎利文さんの代表作である「Phantasmal
+                  Overtureシリーズ（vol.1～9）」の1つです。 1st
+                  stage唯一のマンドリン曲として、壮大な音楽で締めくくります。<br />
+                  &emsp;「星の航路」は、大航海時代に星を頼りに新大陸を目指した船員たちの航海を描いた楽曲です。
+                  希望に満ちた船出から、航海中の嵐、そして夜空に静かに輝く星々が織りなす情景がドラマチックに表現されています。
+                  その音楽のストーリー性とダイナミズムが、この曲の大きな魅力です。
+                  曲の中間部には2nd
+                  stageでは指揮者を務めるギターのパートリーダーによるソロがあります。
+                  クラシックギターならではの繊細な音色で美しい情景を表現します。<br />
+                  &emsp; 1st
+                  Stageのフィナーレにふさわしいこの楽曲で、大航海時代の航海を感じてみてください。
+                </p>
+              </li>
+            </ul>
+
+            <!-- 2nd Stage -->
+            <h6 class="fw-bold" style="color: #5c5c5caf">2nd Stage</h6>
+            <ul class="list-unstyled">
+              <li class="mb-4">
+                <strong>Egmont Overture</strong><br />
+                &emsp;Ludwig van Beethoven / 壷井一歩 編<br />
+                <p class="text-muted mt-2">
+                  &emsp;この曲は、ベートーヴェンがゲーテの戯曲「エグモント」のために作曲した序曲です。<br />
+                  &emsp;戯曲は、オランダ独立運動の初期に活躍した実在の人物エグモント伯の物語を描いており、この序曲ではそのあらすじが音楽を通して巧みに暗示されています。
+                  序曲は、エグモントが受ける圧政を象徴するような重々しいリズムで始まり、物語の悲劇を暗示する暗い部分が続きます。
+                  しかし、終盤では情熱的で力強い音楽へと展開し、自由を勝ち取る喜びに満ちたクライマックスを迎えます。<br />
+                  &emsp;
+                  この曲はクラシック曲に挑戦したいという部員の想いから選ばれました。
+                  練習を進める中で、クラシック音楽やベートーヴェン特有の難しさを実感しながらも、部員たちは一丸となってこの曲を作り上げてきました。
+                  また、この曲では名古屋大学吹奏楽団の団員にもティンパニの賛助として協力をいただいております。<br />
+                  &emsp;
+                  ベートーヴェンの緊張感あふれる重厚な音楽が、どのように表現されるのか。自由への情熱を感じられるこの壮大な序曲にぜひご注目ください！
+                </p>
+              </li>
+              <li class="mb-4">
+                <strong>Ouverture Historique No.2</strong><br />
+                &emsp;帰山栄治<br />
+                <p class="text-muted mt-2">
+                  &emsp;この曲は、名古屋大学ギターマンドリンクラブのOBである帰山栄治さんの代表作「Ouverture
+                  Historique」シリーズの第2作目です。
+                  クラブからの委嘱を受け、1978年に初演されました。 「Ouverture
+                  Historique（ウヴェルチュール・イストリーク）」はフランス語で「歴史的序曲」を意味します。
+                  名古屋大学ギターマンドリンクラブでの演奏は今回で9回目となります。<br />
+                  &emsp;
+                  この曲が選ばれた背景には、「帰山さんの曲をこれからも名大ギタマンに残していきたい」という部員の強い想いがありました。
+                  部内で帰山さんの楽曲が演奏される機会が減るのではないかという危機感の中、後輩にその魅力を伝えるべく、この曲が選曲されました。<br />
+                  &emsp;
+                  練習を重ねる中で、最初は「とっつきにくい」と感じたこの曲も、次第にその魅力に引き込まれ、部員たちは全力で取り組んできました。
+                  低音パートの人数の少なさに苦労しながらも、この曲を大切にしてきたOB・OGの皆様、そして初めてこの曲を聴く方々へ、帰山さんの楽曲が持つ爆発的なエネルギーを全力でお届けできるよう準備を進めてきました。<br />
+                  &emsp;
+                  ぜひ、この楽曲が持つ熱いエネルギーと情熱的な演奏をお楽しみください！
+                </p>
+              </li>
+              <li class="mb-4">
+                <strong>Bon voyage</strong><br />
+                &emsp;末廣健児<br />
+                <p class="text-muted mt-2">
+                  &emsp;「Bon
+                  voyage」は、旅立ちをテーマにした作品で、新たな旅への希望や喜びを感じさせる楽曲です。
+                  タイトルに込められた「voyage」（船旅、空の旅）と、フランス語で「良い旅を」を意味する「Bon
+                  voyage」が象徴するように、冒険や新しい世界への期待感を音楽で表現しています。<br />
+                  &emsp;
+                  楽曲は、軽やかなリズムで始まる2ndパートが特徴的で、明るく前向きな雰囲気を作り出します。
+                  途中にはチェロパートのパートリーダーによるソロがあり、その後も技術的に挑戦的な部分が各パートに登場します。
+                  またこの曲にもフルートが加わっており、1年生二人が担当してくれます。演奏の中で重要な役割を果たし、曲にさらなる輝きを与えています。<br />
+                  &emsp;
+                  この演奏会のフィナーレを飾る楽曲として、部員一同が全力で演奏し、皆様の心に新たな旅立ちの気持ちを届けられるように心を込めて演奏します。
+                  希望に満ちたこの楽曲で、皆様も新しい冒険へと旅立つ気持ちを感じていただけることを願っています。
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター、一番下に出るやつ -->
+    <section id="contact">
+      <div class="site-footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-5 mx-auto">
+              <div class="widget">
+                <h3>お問い合わせ</h3>
+                <p>
+                  お問い合わせは下記メールリンクよりメールソフトウェアを起動してお送りください。
+                  お気軽な質問等に関してはXもしくはインスタグラムのダイレクトメールでもお答えします。
+                </p>
+              </div>
+              <!-- /.widget -->
+              <div class="widget">
+                <h3>Connect</h3>
+                <ul class="list-unstyled social">
+                  <li>
+                    <a href="mailto:gitamania.nu@gmail.com"
+                      ><span class="icon-envelope"></span
+                    ></a>
+                  </li>
+                  <!-- メールリンクの追加 -->
+                  <li>
+                    <a href="https://www.instagram.com/meidai_gmc/"
+                      ><span class="icon-instagram"></span
+                    ></a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://x.com/meidaimandlin?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                      ><span class="icon-twitter"></span
+                    ></a>
+                  </li>
+                  <!-- <li><a href="#"><span class="icon-facebook"></span></a></li>
+                                  <li><a href="#"><span class="icon-linkedin"></span></a></li>
+                                  <li><a href="#"><span class="icon-pinterest"></span></a></li>
+                                  <li><a href="#"><span class="icon-dribbble"></span></a></li> -->
+                </ul>
+              </div>
+              <!-- /.widget -->
+            </div>
+            <!-- /.col-lg-3 -->
+          </div>
+          <!-- /.row -->
+        </div>
+        <!-- /.container -->
+      </div>
+      <!-- /.site-footer -->
+    </section>
+
+    <!-- Preloader -->
+    <!-- ページの読み込み状態の表示 -->
+    <div id="overlayer"></div>
+    <div class="loader">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/flatpickr.js"></script>
+    <script src="js/glightbox.min.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>

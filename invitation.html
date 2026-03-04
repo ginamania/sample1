@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="author" content="NUGMC 67 bass U.Seita" />
+
+    <!--ファビコンのファイル形式を.gzipにしてサイズを小さくしたほうがいいらしい-->
+    <link rel="shortcut icon" href="favicon.ico" />
+
+    <!--検索エンジンの結果とかに表示されるホームページの説明-->
+    <meta
+      name="description"
+      content="名古屋大学ギターマンドリンクラブ新入生向けページ"
+    />
+
+    <!--どんな言葉で検索されたときに出すか書く。今はほとんど意味ないらしい-->
+    <meta
+      name="keywords"
+      content="名古屋大学ギターマンドリンクラブ, 名大ギタマン, ギターマンドリン, ギタマン"
+    />
+
+    <!-- 外部のフォントを読み込むためのやつ -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+
+    <!-- 外部のKoHoというフォントを読み込んでる。最後のrelはこのリンクがスタイルシート（CSS）であることを指定している -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=KoHo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- アイコンフォントをcssファイルから読み込んでる -->
+    <link rel="stylesheet" href="fonts/icomoon/style.css" />
+    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
+
+    <!-- なんかいろんなcssファイルを読んでる -->
+    <link rel="stylesheet" href="css/tiny-slider.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/flatpickr.min.css" />
+    <link rel="stylesheet" href="css/glightbox.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+      .no-link-color {
+        color: #000; /* 例: 黒色 */
+        text-decoration: none;
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+    <!-- Google tag (gtag.js) -->
+ <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-DLJZBERTF1"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-DLJZBERTF1");
+    </script>
+    
+    <title>名古屋大学ギターマンドリンクラブ新入生向けページ</title>
+  </head>
+
+  <body>
+    <!-- モバイル用のナビゲーションメニューを作成するための構造を定義している -->
+    <div class="site-mobile-menu site-navbar-target">
+      <div class="site-mobile-menu-header">
+        <div class="site-mobile-menu-close">
+          <span class="icofont-close js-menu-toggle"></span>
+        </div>
+      </div>
+      <div class="site-mobile-menu-body"></div>
+    </div>
+
+    <!-- ウェブサイトのナビゲーションメニューを構成するためのもの
+		サイトのヘッダー部分にナビゲーションバーを作成し、異なるリンクやメニュー項目を表示している -->
+    <nav class="site-nav mt-3 clearfix">
+      <div class="container">
+        <div class="site-navigation d-flex align-items-center">
+          <div class="d-flex align-items-center">
+            <img
+              src="images/logo.png"
+              alt="Logo Image"
+              class="rounded-circle me-2"
+              style="width: 40px; height: 40px"
+            />
+            <a href="#home" class="logo m-0 float-start">NUGMC</a>
+          </div>
+
+          <!-- ナビゲーションメニュー -->
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-start site-menu ms-3"
+            style="z-index: 1020"
+          >
+            <li><a href="index.html">ホーム</a></li>
+            <li class="active"><a href="#home">新入生の方へ</a></li>
+            <!-- <li><a href="#about">About us</a></li> -->
+            <li><a href="index.html#concert">演奏会情報</a></li>
+            <!-- <li><a href="#introductions">パート紹介</a></li> -->
+            <li class="has-children">
+              <a href="index.html#introductions">パート紹介</a>
+              <ul class="dropdown">
+                <li><a href="introductions/Mandolin.html">マンドリン</a></li>
+                <li><a href="introductions/Mandola.html">マンドラ</a></li>
+                <li><a href="introductions/Guitar.html">ギター</a></li>
+                <li><a href="introductions/Mandoloncello.html">チェロ</a></li>
+                <li>
+                  <a href="introductions/Contrabass.html">コントラバス</a>
+                </li>
+                <li><a href="introductions/Mandolone.html">ローネ</a></li>
+              </ul>
+            </li>
+            <li><a href="PreviousConcerts.html">過去の演奏会</a></li>
+            <!-- <li><a href="#members">Member introductions</a></li> -->
+            <li><a href="index.html#contact">お問い合わせ</a></li>
+          </ul>
+
+          <ul
+            class="js-clone-nav d-none d-lg-inline-block text-end site-menu ms-auto"
+          >
+            <li class="cta-button">
+              <a href="mailto:gitamania.nu@gmail.com">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- スマホで見た時に表示されるメニュー -->
+          <a
+            href="#"
+            class="burger ms-auto float-end site-menu-toggle js-menu-toggle d-inline-block d-lg-none"
+            data-toggle="collapse"
+            data-target="#main-navbar"
+          >
+            <span></span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- メイン -->
+    <section id="home">
+      <div class="hero">
+        <div class="container">
+          <!-- 中央に画像貼る -->
+          <div class="row justify-content-center align-items-center">
+            <div
+              class="col-lg-12 d-flex justify-content-center"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="image-wrap">
+                <img
+                  src="images/invitation/top.jpg"
+                  alt="Image"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">
+          名古屋大学ギターマンドリンクラブについて
+        </h2>
+        <div class="mt-4">
+          <h4 class="fw-bold">🎶 マンドリンの世界へようこそ！</h4>
+          <p>
+            私たち
+            <strong>名古屋大学ギター・マンドリンクラブ（NUGMC）</strong>
+            は、文化サークル連盟に所属する公認音楽系サークルです。
+          </p>
+          <ul>
+            <li>
+              <strong>年2回の定期演奏会（5月・12月）</strong>
+              に向けて楽しく活動！
+            </li>
+            <li>
+              <strong>名大祭での模擬店出店や年3回の合宿</strong>
+              など、イベントも盛りだくさん！
+            </li>
+            <li>
+              <strong>部内発表会や他大学との交流</strong>
+              もあり、仲間と一緒に成長できます。
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-4">
+          <h4 class="fw-bold">📖 未経験でも大丈夫！</h4>
+          <p>
+            実は、
+            <strong
+              >ほとんどのメンバーが大学からマンドリンを始めています！</strong
+            >
+          </p>
+          <p>
+            「楽譜が読めない…」「楽器を触ったことがない…」そんな方も心配いりません。
+          </p>
+          <p>
+            やさしい先輩が
+            <strong>基礎から丁寧に教えてくれる</strong>
+            ので、初心者でも安心して楽器を始められます。
+          </p>
+          <p>
+            もちろん、「別の楽器をやっていたけど、新しい楽器に挑戦したい！」という方も大歓迎です！
+          </p>
+        </div>
+
+        <div class="mt-4">
+          <h4 class="fw-bold">✨ メリハリのある活動</h4>
+          <p>NUGMCは、</p>
+          <blockquote class="blockquote text-center">
+            <p class="fw-bold">
+              「楽しむときは全力で楽しむ！<br />真剣に取り組むときはしっかり集中！」
+            </p>
+          </blockquote>
+          <p>そんな <strong>バランスの取れた</strong> サークルです。</p>
+          <p>
+            3年間の活動を通して、<br /><strong
+              >楽器の技術だけでなく、尊敬できる先輩や一生の仲間</strong
+            >
+            も見つかるはず。
+          </p>
+          <p>ぜひ一度、私たちの活動を見に来てください！</p>
+        </div>
+
+        <div class="mt-5">
+          <h4 class="fw-bold">🎼 技術顧問のご紹介</h4>
+          <p>
+            私たちは、外部顧問の先生として
+            <strong>井上泰信（いのうえやすのぶ）氏</strong>
+            に指導を頂いています。
+          </p>
+          <p>
+            井上氏は、日本のマンドリン界で知らない人はいないほどの実力者です。現在、<strong
+              >特定非営利活動法人 ARTE MANDOLINISTICA</strong
+            >
+            の理事長兼音楽監督を務め、
+            日本各地のマンドリンクラブで指導を行っています。
+          </p>
+          <p>
+            京都在住の井上氏は、東北大学、京都教育大学、名古屋大学など、
+            多くの高校・大学のマンドリンクラブで技術顧問として活躍されています。
+          </p>
+          <p>
+            私たちの活動も、井上先生のご指導のもと、より充実したものとなっています！
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 活動日時 -->
+    <section id="schedule" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">活動日時と場所</h2>
+        <table class="table table-bordered">
+          <thead class="table-light">
+            <tr>
+              <th>曜日</th>
+              <th>時間</th>
+              <th>活動場所</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2">木曜日</td>
+              <td>
+                16:30〜19:00
+                (この時間に授業がある場合は授業終わりにやります！)<br />
+                &lt;長期休暇中&gt; 13:00〜18:00
+              </td>
+              <td rowspan="2">山の上課外活動施設</td>
+              <!-- 木曜日の活動場所 -->
+            </tr>
+            <tr></tr>
+            <!-- rowspan で結合したので空行 -->
+            <tr>
+              <td>土曜日</td>
+              <td>13:00〜18:00</td>
+              <td>山の上課外活動施設</td>
+              <!-- 土曜日の活動場所 -->
+            </tr>
+            <tr>
+              <td colspan="3" class="table-warning">
+                ※ 演奏会前は日曜日も活動があります。<br />
+                ※
+                これらの活動時間以外でも、練習室が空いている時間は自由に個人練習が出来ます！
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 年間予定 -->
+    <section id="annual" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">年間予定</h2>
+        <div class="timeline">
+          <div class="row mb-4">
+            <div class="col-md-7">
+              <h5>4月 - 新歓イベント</h5>
+              <p>新入生向けの体験会やミニコンサート、食事会などを行います！</p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselApril"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/4-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/4-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/4-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselApril"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselApril"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6 order-md-2">
+              <h5>5月 - 合同演奏会</h5>
+              <p>
+                他大学と合同で演奏会を行います。
+                約100名の演奏者が一堂に会し、演奏をします。
+                2024年は東北大学と東京大学と合同で東京のホールで演奏会を行いました!
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselMay"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/5-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/5-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/5-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselMay"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselMay"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6">
+              <h5>
+                8月 - <br />東海学生マンドリン連盟合同演奏会<br />
+                夏合宿
+              </h5>
+              <p>
+                8月の前半には東海の大学マンドリンサークルでの合同演奏会があります。
+                去年は三重大学、名古屋市立大学、静岡大学で行いました。
+                他大学との合同ステージもあり、他大学の人とも仲良くなることが出来ます。<br />
+                また、8月の後半には夏合宿を行います。
+                昨年は岐阜で4泊5日の合宿を行いました。
+                定期演奏会への向けての練習が本格的に始まる合宿で、練習だけでなくレクリエーションやバーベキューも行います！
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselAugust"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/8-1.JPG"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-4.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-5.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-6.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/8-7.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselAugust"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselAugust"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6 order-md-2">
+              <h5>10月 - 秋合宿</h5>
+              <p>
+                2泊3日の秋合宿を知多半島の旅館で行います。
+                定期演奏会に向けての大詰めの練習を行います！
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselOctober"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/10-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/10-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/10-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/10-4.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselOctober"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselOctober"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6">
+              <h5>11月 - 部内発表会</h5>
+              <p>
+                部内発表会を行います！
+                好きなメンバーと好きな曲のアンサンブルやソロ演奏を披露します。
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselNovember"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/11-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-4.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-5.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-6.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-7.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/11-8.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselNovember"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselNovember"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6 order-md-2">
+              <h5>12月 - 定期演奏会</h5>
+              <p>
+                私たちのサークルのメインイベントの定期演奏会があります！
+                約半年間練習した成果を発表する場です。
+                3年生はこの演奏会をもって引退となります。
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselDecember"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/12-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/12-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/12-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/12-4.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/12-5.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/12-6.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselDecember"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselDecember"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-md-6">
+              <h5>3月 - 春合宿</h5>
+              <p>
+                5月の合同演奏会に向けて、他大学と合宿を行います!
+                昨年は新潟で4泊5日の合宿を行いました。
+              </p>
+            </div>
+            <div class="col-md-5">
+              <div
+                id="carouselMarch"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img
+                      src="images/invitation/annual/3-1.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/3-2.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/3-3.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="images/invitation/annual/3-4.jpg"
+                      class="d-block w-100 rounded"
+                      alt="新歓イベント"
+                    />
+                  </div>
+                </div>
+                <a
+                  class="carousel-control-prev"
+                  href="#carouselMarch"
+                  role="button"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <a
+                  class="carousel-control-next"
+                  href="#carouselMarch"
+                  role="button"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section id="faq" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">よくある質問</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question1"
+                aria-expanded="true"
+                aria-controls="question1"
+              >
+                Q1: 男女比は？
+              </button>
+            </h2>
+            <div
+              id="question1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">女子7男子3くらいです!</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question2"
+                aria-expanded="false"
+                aria-controls="question2"
+              >
+                Q2: お金はどれくらいかかる？
+              </button>
+            </h2>
+            <div
+              id="question2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                毎月1500円の部費と合宿費が別でかかります。
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question3"
+                aria-expanded="false"
+                aria-controls="question3"
+              >
+                Q3: 練習に来られない曜日があるけど大丈夫？
+              </button>
+            </h2>
+            <div
+              id="question3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                参加できる曜日、時間に来ていただければ大丈夫です。
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question4"
+                aria-expanded="false"
+                aria-controls="question4"
+              >
+                Q4: 名大生じゃなくても参加できる？
+              </button>
+            </h2>
+            <div
+              id="question4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                参加できます!現在3名のメンバーが他大学に通いながら活動しています。
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question5"
+                aria-expanded="false"
+                aria-controls="question5"
+              >
+                Q5: 楽器を買う必要は？
+              </button>
+            </h2>
+            <div
+              id="question5"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                しばらくの間は学校にある楽器を使用して練習します!楽器が弾けるようになり、だいたい11月ごろに楽器の購入を検討していただきます。
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#question6"
+                aria-expanded="false"
+                aria-controls="question6"
+              >
+                Q6: 希望したパートに入れる？
+              </button>
+            </h2>
+            <div
+              id="question6"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                基本的には一年生の希望したパートに入ることが出来ます。
+                しかし、貸し出せる楽器の数に限りがあるため、希望に添えない場合もあります。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター、一番下に出るやつ -->
+    <section id="contact">
+      <div class="site-footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-5 mx-auto">
+              <div class="widget">
+                <h3>お問い合わせ</h3>
+                <p>
+                  お問い合わせは下記メールリンクよりメールソフトウェアを起動してお送りください。
+                  お気軽な質問等に関してはXもしくはインスタグラムのダイレクトメールでもお答えします。
+                </p>
+              </div>
+              <!-- /.widget -->
+              <div class="widget">
+                <h3>Connect</h3>
+                <ul class="list-unstyled social">
+                  <li>
+                    <a href="mailto:gitamania.nu@gmail.com"
+                      ><span class="icon-envelope"></span
+                    ></a>
+                  </li>
+                  <!-- メールリンクの追加 -->
+                  <li>
+                    <a href="https://www.instagram.com/meidai_gmc/"
+                      ><span class="icon-instagram"></span
+                    ></a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://x.com/meidaimandlin?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                      ><span class="icon-twitter"></span
+                    ></a>
+                  </li>
+                  <!-- <li><a href="#"><span class="icon-facebook"></span></a></li>
+                                      <li><a href="#"><span class="icon-linkedin"></span></a></li>
+                                      <li><a href="#"><span class="icon-pinterest"></span></a></li>
+                                      <li><a href="#"><span class="icon-dribbble"></span></a></li> -->
+                </ul>
+              </div>
+              <!-- /.widget -->
+            </div>
+            <!-- /.col-lg-3 -->
+          </div>
+          <!-- /.row -->
+        </div>
+        <!-- /.container -->
+      </div>
+      <!-- /.site-footer -->
+    </section>
+
+    <!-- Preloader -->
+    <!-- ページの読み込み状態の表示 -->
+    <div id="overlayer"></div>
+    <div class="loader">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/tiny-slider.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/flatpickr.js"></script>
+    <script src="js/glightbox.min.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>
